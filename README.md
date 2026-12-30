@@ -1,4 +1,3 @@
-# Compact-Models-for-At-Risk-Students
 <h1 align="center">ClusterSU + SwarmWrap</h1>
 <p align="center"><strong>Compact models for identifying students at risk of failing</strong></p>
 <p align="center">
